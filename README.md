@@ -1,16 +1,15 @@
 ## Hi there 👋
 
-<!--
-**1vishu2/1vishu2** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 🛠 Data Science Skills
 
-Here are some ideas to get you started:
+| Category | Skills |
+|---|---|
+| Programming | Python, SQL |
+| Data Analysis | EDA, Data Cleaning, Feature Engineering |
+| Visualization | Matplotlib, Seaborn, Plotly |
+| Statistics | Probability, Hypothesis Testing |
+| AI & ML Concepts | Machine Learning, Deep Learning, CNN, RNN, NLP, Computer Vision |
+| Generative AI | Transformers, Prompt Engineering |
+| Libraries | Pandas, NumPy, Scikit-learn, TensorFlow, PyTorch, OpenCV |
+| Deployment | Streamlit, Flask |
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
